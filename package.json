@@ -41,7 +41,7 @@
     "organization": true
   },
   "devDependencies": {
-    "@alma-cdk/construct-library": "^2.3.0",
+    "@alma-cdk/construct-library": "^2.4.1",
     "@aws-sdk/client-ssm": "^3.1102.0",
     "@types/change-case": "^2.3.5",
     "@types/jest": "^30",
@@ -50,7 +50,7 @@
     "@typescript-eslint/eslint-plugin": "^8",
     "@typescript-eslint/parser": "^8",
     "aws-cdk-lib": "2.260.0",
-    "commit-and-tag-version": "^12",
+    "commit-and-tag-version": "^13",
     "constructs": "10.7.2",
     "eslint": "^9",
     "eslint-config-prettier": "^10.1.8",
@@ -65,7 +65,7 @@
     "jsii-pacmak": "^1.139.0",
     "jsii-rosetta": "~6.0.7",
     "prettier": "^3.9.6",
-    "projen": "^0.101.24",
+    "projen": "^0.105.8",
     "ts-jest": "^29",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.2"
@@ -91,12 +91,12 @@
     "ssm"
   ],
   "engines": {
-    "node": ">= 22 <= 26"
+    "node": ">= 22.13.0 <= 26"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "11.19.0",
+      "version": "12.23.0",
       "onFail": "warn"
     }
   },
@@ -107,7 +107,7 @@
     "access": "public"
   },
   "version": "0.0.0",
-  "packageManager": "pnpm@11.19.0",
+  "packageManager": "pnpm@12.23.0",
   "jest": {
     "coverageProvider": "v8",
     "testMatch": [
