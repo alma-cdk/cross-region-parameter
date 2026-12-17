@@ -42,6 +42,15 @@ const project = new AlmaCdkConstructLibrary({
       // GHSA-5p4m-2wfm-xmqj, GHSA-h67p-54hq-rp68 and GHSA-2883-xcg3-v3hh.
       // Scoped to 3 so that eslint's js-yaml 4.x is left on its own major.
       "js-yaml@3": "^3.15.2",
+      // glob 7 has no fix for GHSA-c6wh-w8c3-cv3g, and its two users cannot
+      // simply be moved to glob 14. test-exclude 6 calls
+      // `promisify(require("glob"))`, which fails on glob 14, so it moves to
+      // test-exclude 7 instead. babel-plugin-istanbul only uses its constructor
+      // and shouldInstrument(), which 7.x keeps, and the existing glob override
+      // lifts its glob 10 to 14. eslint-import-resolver-typescript 2.x imports
+      // only `sync`, which glob 14 still exports.
+      "test-exclude@6": "^7.0.1",
+      "eslint-import-resolver-typescript@2>glob": "^14.0.6",
     },
   },
 });
